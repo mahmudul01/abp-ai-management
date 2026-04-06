@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-{{ .Chart.Name }}-configmap
+data:
+  dynamic-env.json: |-
+    {
+        "production": "true",
+        "application": {
+            "baseUrl": "{{ include "aimanagement.hosts.angular" . }}",
+            "name": "AiManagement",
+            "logoUrl": ""
+        },
+        "oAuthConfig": {
+            "issuer": "{{ include "aimanagement.hosts.httpapi" . }}",
+            "redirectUri": "{{ include "aimanagement.hosts.angular" . }}",
+            "requireHttps": "false",
+            "clientId": "AiManagement_App",
+            "responseType": "code",
+            "scope": "offline_access AiManagement",
+            "strictDiscoveryDocumentValidation": false,
+            "skipIssuerCheck": true
+        },
+        "apis": {
+            "default": {
+                "url": "{{ include "aimanagement.hosts.httpapi" . }}",
+                "rootNamespace": "Acme.AiManagement"
+            }
+        }
+    }

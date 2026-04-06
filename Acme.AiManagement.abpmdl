@@ -1,0 +1,129 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.TextTemplateManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.LanguageManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.OpenIddict.Pro": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.Gdpr": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.AuditLogging.Pro": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Saas": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.Identity.Pro": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.Account.Pro": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "04/06/2026 05:35:16 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "Acme.AiManagement.Application": {
+      "path": "src/Acme.AiManagement.Application/Acme.AiManagement.Application.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.Application.Tests": {
+      "path": "test/Acme.AiManagement.Application.Tests/Acme.AiManagement.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Acme.AiManagement.Domain.Shared": {
+      "path": "src/Acme.AiManagement.Domain.Shared/Acme.AiManagement.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.Application.Contracts": {
+      "path": "src/Acme.AiManagement.Application.Contracts/Acme.AiManagement.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.HttpApi": {
+      "path": "src/Acme.AiManagement.HttpApi/Acme.AiManagement.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.HttpApi.Client": {
+      "path": "src/Acme.AiManagement.HttpApi.Client/Acme.AiManagement.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.EntityFrameworkCore.Tests": {
+      "path": "test/Acme.AiManagement.EntityFrameworkCore.Tests/Acme.AiManagement.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Acme.AiManagement.EntityFrameworkCore": {
+      "path": "src/Acme.AiManagement.EntityFrameworkCore/Acme.AiManagement.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.TestBase": {
+      "path": "test/Acme.AiManagement.TestBase/Acme.AiManagement.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Acme.AiManagement.Domain.Tests": {
+      "path": "test/Acme.AiManagement.Domain.Tests/Acme.AiManagement.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Acme.AiManagement.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Acme.AiManagement.HttpApi.Client.ConsoleTestApp/Acme.AiManagement.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Acme.AiManagement.DbMigrator": {
+      "path": "src/Acme.AiManagement.DbMigrator/Acme.AiManagement.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.HttpApi.Host": {
+      "path": "src/Acme.AiManagement.HttpApi.Host/Acme.AiManagement.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "Acme.AiManagement.Domain": {
+      "path": "src/Acme.AiManagement.Domain/Acme.AiManagement.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

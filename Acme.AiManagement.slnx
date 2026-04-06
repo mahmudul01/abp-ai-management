@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/Acme.AiManagement.Domain/Acme.AiManagement.Domain.csproj" />
+        <Project Path="src/Acme.AiManagement.Application/Acme.AiManagement.Application.csproj" />
+        <Project Path="src/Acme.AiManagement.EntityFrameworkCore/Acme.AiManagement.EntityFrameworkCore.csproj" />
+        <Project Path="src/Acme.AiManagement.Domain.Shared/Acme.AiManagement.Domain.Shared.csproj" />
+        <Project Path="src/Acme.AiManagement.Application.Contracts/Acme.AiManagement.Application.Contracts.csproj" />
+        <Project Path="src/Acme.AiManagement.HttpApi/Acme.AiManagement.HttpApi.csproj" />
+        <Project Path="src/Acme.AiManagement.HttpApi.Client/Acme.AiManagement.HttpApi.Client.csproj" />
+        <Project Path="src/Acme.AiManagement.DbMigrator/Acme.AiManagement.DbMigrator.csproj" />
+        <Project Path="src/Acme.AiManagement.HttpApi.Host/Acme.AiManagement.HttpApi.Host.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/Acme.AiManagement.Application.Tests/Acme.AiManagement.Application.Tests.csproj" />
+        <Project Path="test/Acme.AiManagement.EntityFrameworkCore.Tests/Acme.AiManagement.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/Acme.AiManagement.TestBase/Acme.AiManagement.TestBase.csproj" />
+        <Project Path="test/Acme.AiManagement.Domain.Tests/Acme.AiManagement.Domain.Tests.csproj" />
+        <Project Path="test/Acme.AiManagement.HttpApi.Client.ConsoleTestApp/Acme.AiManagement.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

@@ -1,0 +1,4 @@
+image:
+  repository: "aimanagement/angular"
+  tag: "latest"
+  pullPolicy: IfNotPresent

@@ -1,0 +1,4 @@
+image:
+  repository: "aimanagement/httpapihost"
+  tag: "latest"
+  pullPolicy: IfNotPresent

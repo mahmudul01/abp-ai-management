@@ -1,0 +1,4 @@
+global:
+  tlsSecret: "aimanagement-local-tls"
+  abpStudioClient:
+    studioUrl: "http://abp-studio-proxy:38271"

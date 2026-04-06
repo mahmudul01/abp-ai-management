@@ -1,0 +1,25 @@
+{
+  "production": true,
+  "application": {
+    "baseUrl":"http://localhost:4200",
+    "name": "AiManagement",
+    "logoUrl": ""
+  },
+  "oAuthConfig": {
+    "issuer": "https://localhost:44344/",
+    "redirectUri": "http://localhost:4200",
+    "clientId": "AiManagement_App",
+    "responseType": "code",
+    "scope": "offline_access openid profile email phone AiManagement"
+  },
+  "apis": {
+    "default": {
+      "url": "https://localhost:44344",
+      "rootNamespace": "AiManagement"
+    },
+    "AbpAccountPublic": {
+      "url": "https://localhost:44344",
+      "rootNamespace": "AbpAccountPublic"
+    }
+  }
+}
